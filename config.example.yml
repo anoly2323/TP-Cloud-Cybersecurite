@@ -1,0 +1,14 @@
+# Configuration exemple du projet cloud
+
+cloud:
+  provider: azure
+  region: francecentral
+  environment: dev
+
+network:
+  name: network-dev
+  subnet: 192.168.10.0/24
+
+security:
+  admin_username: adminuser
+  api_key_env: CLOUD_API_KEY
