@@ -1,0 +1,23 @@
+# Fichiers de configuration locaux
+.env
+.env.*
+!.env.example
+config.local.yml
+config.yml
+
+# Clés privées
+*.pem
+*.key
+*.ppk
+id_rsa
+id_ed25519
+
+# Fichiers Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Garder le fichier exemple
+!config.example.yml
