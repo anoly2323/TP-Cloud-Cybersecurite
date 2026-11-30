@@ -3,6 +3,7 @@
 .env.*
 !.env.example
 config.local.yml
+config.yml
 
 # Clés privées
 *.pem
