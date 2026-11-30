@@ -21,3 +21,6 @@ id_ed25519
 
 # Garder le fichier exemple
 !config.example.yml
+
+# Configuration locale du TP Ansible
+config/config.yml
