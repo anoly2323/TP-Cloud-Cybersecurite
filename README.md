@@ -1,15 +1,16 @@
 # TP GitHub - Cloud et Cybersécurité
 
 ## Présentation
-Ce dépôt a été crée dans le cadre du TP Git et GitHub à INGETIS. Le but du TP est d'apprendre à organiser les différentes tâches d'un projet cloud avec les issues GitHub.
+Ce dépôt a été crée dans le cadre du TP Git et GitHub à INGETIS. Le but est d'apprendre à organiser les tâches d'un projet informatique en groupe avec GitHub, en prenant en compte la sécurité et le cloud.
 
-## Les tâches à faire
-- #1 : Audit des secrets locaux
-- #2 : Playbook Ansible
-- #3 : Fichier de configuration exemple
-- #4 : Sécurisation du .gitignore
-- #5 : Documentation de sécurité
+## Les tâches du projet
+- #1 : Vérifier les fichiers avant un commit pour éviter les fuites de mots de passe.
+- #2 : Automatiser la configuration des serveurs avec Ansible.
+- #3 : Créer un fichier de configuration cloud exemple.
+- #4 : Modifier le .gitignore pour éviter d'envoyer des fichiers sensibles.
+- #5 : Faire une documentation sur les règles de sécurité.
 
-Chaque issue contient les choses à faire et un label selon le type de tâche. L'objectif est de regrouper les tâches dans le jalon Version 1.0.
+## Organisation du groupe
+Les tâches sont réparties entre les trois membres du groupe. Chaque issue a un responsable et un label pour indiquer le type de tâche. Elles sont toutes dans le jalon Version 1.0 pour pouvoir suivre leur avancement.
 
-Il faut faire attention a ne pas envoyer de vrais mots de passe ou de clés privées sur le dépôt.
+Le dépôt est privé, seuls les personnes autorisées peuvent y accéder.
